@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "2135253316",
+    "project_id": "turf-booking-623b2",
+    "storage_bucket": "turf-booking-623b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2135253316:android:601d2b376e881ec5d7f711",
+        "android_client_info": {
+          "package_name": "com.example.turf_it"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCO7v8CCnkXjaF04FVJShXkLNGTfReXeBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
